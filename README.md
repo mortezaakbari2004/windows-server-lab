@@ -3,7 +3,7 @@
 ---
 # Windows Server Active Directory & Infrastructure Lab
 
-A hands-on virtual lab built on Windows Server 2026 and a Windows client. It covers Active Directory Domain Services, DNS, DHCP, domain join, and Group Policy. This is a self-built lab project, not a production deployment.
+A hands-on virtual lab built on Windows Server 2025 and a Windows client. It covers Active Directory Domain Services, DNS, DHCP, domain join, and Group Policy. This is a self-built lab project, not a production deployment.
 
 ## Project Overview
 
