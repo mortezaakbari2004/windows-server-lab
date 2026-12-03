@@ -153,37 +153,37 @@ gpupdate /force
 
 ### راه‌اندازی دامین کنترلر (Domain Controller Setup)
 
-![پیکربندی آی‌پی استاتیک DC01](screenshots/01-server-static-ip.png)
+![پیکربندی آی‌پی استاتیک DC01](screenshots/01-vmware-tools-running.png)
 *تصویر ۱. پیکربندی کارت شبکه سرور DC01 و اختصاص آدرس استاتیک.*
 
-![نصب رول AD DS](screenshots/02-adds-role-installation.png)
+![نصب رول AD DS](screenshots/02-server-rename-dc01.png)
 *تصویر ۲. نصب سرویس دامنه اکتیو دایرکتوری در Server Manager.*
 
-![ترفیع سرور به دامین کنترلر](screenshots/03-domain-promotion-configuration.png)
+![ترفیع سرور به دامین کنترلر](screenshots/03-static-ip-config.png)
 *تصویر ۳. پیکربندی و ارتقای DC01 به عنوان اولین دامین کنترلر دامنه `lab.local`.*
 
 ### اشیاء و ساختار سازمانی اکتیو دایرکتوری (Active Directory Objects)
 
-![ساختار OU در ADUC](screenshots/04-aduc-ou-structure.png)
+![ساختار OU در ADUC](screenshots/04-clean-base-snapshot.png)
 *تصویر ۴. سلسله‌مراتب واحدهای سازمانی Company_HQ و گروه‌های امنیتی در ADUC.*
 
-![ساخت حساب کاربری دامین](screenshots/05-aduc-user-created.png)
+![ساخت حساب کاربری دامین](screenshots/05-ad-ds-role-installed.png)
 *تصویر ۵. حساب کاربری makbari ایجادشده در اکتیو دایرکتوری.*
 
 ### سرویس DNS
 
-![زون‌های DNS](screenshots/06-dns-zones-configured.png)
+![زون‌های DNS](screenshots/06-ad-prerequisites-passed.png)
 *تصویر ۶. پیکربندی Forward Lookup Zone و رکوردهای دامنه `lab.local`.*
 
 ### سرویس DHCP
 
-![نصب رول DHCP](screenshots/07-dhcp-role-installed.png)
+![نصب رول DHCP](screenshots/07-dc-login-domain.png)
 *تصویر ۷. نصب رول و مرحله Authorization سرویس DHCP در اکتیو دایرکتوری.*
 
 ![پیکربندی اسکوپ DHCP](screenshots/08-dhcp-scope-configured.png)
 *تصویر ۸. تعریف بازه اسکوپ آی‌پی از ۱۹۲.۱۶۸.۱۰.۵۰ تا ۱۹۲.۱۶۸.۱۰.۱۵۰.*
 
-![اسکوپ DHCP فعال](screenshots/09-dhcp-scope-active.png)
+![اسکوپ DHCP فعال](screenshots/09-dhcp-scope-configured.png)
 *تصویر ۹. وضعیت فعال اسکوپ و اعمال گزینه‌های Router و DNS.*
 
 ### پیکربندی و اعتبارسنجی کلاینت (Client Configuration)
