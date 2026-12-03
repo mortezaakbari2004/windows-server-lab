@@ -15,7 +15,7 @@ This lab sets up a small Active Directory environment in a virtualized setup. A 
 |---|---|
 | Domain name | `lab.local` |
 | Domain Controller | DC01 |
-| DC01 operating system | Windows Server 2026 |
+| DC01 operating system | Windows Server 2025 |
 | DC01 IP address | `192.168.10.10 /24` (static) |
 | DC01 default gateway | `192.168.10.1` |
 | DC01 DNS server | `127.0.0.1` |
