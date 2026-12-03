@@ -128,37 +128,37 @@ All screenshots are stored in the `screenshots/` folder.
 
 ### Domain Controller Setup
 
-![DC01 static IP configuration](screenshots/01-server-static-ip.png)
+![DC01 static IP configuration](screenshots/01-vmware-tools-running.png)
 *Figure 1. Network adapter settings on DC01 with the static IP address.*
 
-![AD DS role installation](screenshots/02-adds-role-installation.png)
+![AD DS role installation](screenshots/02-server-rename-dc01.png)
 *Figure 2. Installation of the Active Directory Domain Services role in Server Manager.*
 
-![Domain controller promotion](screenshots/03-domain-promotion-configuration.png)
+![Domain controller promotion](screenshots/03-static-ip-config.png)
 *Figure 3. Promotion of DC01 as the first domain controller of `lab.local`.*
 
 ### Active Directory Objects
 
-![OU structure in ADUC](screenshots/04-aduc-ou-structure.png)
+![OU structure in ADUC](screenshots/04-clean-base-snapshot.png)
 *Figure 4. The `Company_HQ` OU hierarchy and security groups in Active Directory Users and Computers.*
 
-![Domain user account](screenshots/05-aduc-user-created.png)
+![Domain user account](screenshots/05-ad-ds-role-installed.png)
 *Figure 5. The `makbari` user account created in Active Directory.*
 
 ### DNS
 
-![DNS zones](screenshots/06-dns-zones-configured.png)
+![DNS zones](screenshots/06-ad-prerequisites-passed.png)
 *Figure 6. DNS zones and records for the `lab.local` domain.*
 
 ### DHCP
 
-![DHCP role installed](screenshots/07-dhcp-role-installed.png)
+![DHCP role installed](screenshots/07-dc-login-domain.png)
 *Figure 7. DHCP role installation and authorization.*
 
-![DHCP scope configuration](screenshots/08-dhcp-scope-configured.png)
+![DHCP scope configuration](screenshots/08-aduc-structure-users.png)
 *Figure 8. DHCP scope for the range `192.168.10.50` - `192.168.10.150`.*
 
-![DHCP scope active](screenshots/09-dhcp-scope-active.png)
+![DHCP scope active](screenshots/09-dhcp-scope-configured.png)
 *Figure 9. Active DHCP scope with the configured scope options.*
 
 ### Client Configuration
